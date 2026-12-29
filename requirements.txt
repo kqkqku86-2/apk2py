@@ -1,0 +1,3 @@
+# apk2py hanya mengandalkan pustaka standar Python (stdlib).
+# Tidak ada dependensi eksternal yang perlu diinstal melalui pip.
+# Python 3.10+ direkomendasikan.

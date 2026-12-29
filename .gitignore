@@ -1,0 +1,30 @@
+# Bytecode / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Hasil build / paket
+dist/
+build/
+*.egg-info/
+apk2py.zip
+.apk2py.zip
+
+# Berkas sensitif
+.env
+*.apk
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+OS: generated files
+.DS_Store
+Thumbs.db
